@@ -24,7 +24,7 @@ Swaraj is a programming language with 100% Marathi keywords, designed to honor M
 ### Build from Source
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/urngmi/swaraj
 cd swaraj
 cargo build --release
 ```
