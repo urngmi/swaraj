@@ -6,6 +6,8 @@ use std::process;
 use swaraj::run;
 
 fn print_banner() {
+    // Bhagwa orange color (ANSI code: 208 for orange)
+    print!("\x1b[38;5;208m");
     println!(r#"
   ███████╗██╗    ██╗ █████╗ ██████╗  █████╗      ██╗
   ██╔════╝██║    ██║██╔══██╗██╔══██╗██╔══██╗     ██║
@@ -14,6 +16,7 @@ fn print_banner() {
   ███████║╚███╔███╔╝██║  ██║██║  ██║██║  ██║╚█████╔╝
   ╚══════╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝ 
 "#);
+    print!("\x1b[0m"); // Reset color
     println!("  स्वराज्य (Swaraj) - Marathi Programming Language");
     println!("  Version 0.2.0 | Type 'exit' to quit");
     println!("  ---------------------------------------------------\n");
