@@ -17,7 +17,7 @@ fn print_banner() {
   ╚══════╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝ 
 "#);
     print!("\x1b[0m"); // Reset color
-    println!("  स्वराज्य (Swaraj) - Marathi Programming Language");
+    println!("  Swaraj - Marathi Programming Language");
     println!("  Version 0.2.0 | Type 'exit' to quit");
     println!("  ---------------------------------------------------\n");
 }
@@ -43,7 +43,7 @@ fn main() {
             print_help(&args[0]);
         }
         "-v" | "--version" => {
-            println!("Swaraj (स्वराज्य) v0.2.0");
+            println!("Swaraj v0.2.0");
         }
         _ => {
             run_file(command);
@@ -52,7 +52,7 @@ fn main() {
 }
 
 fn print_help(program_name: &str) {
-    println!("Swaraj (स्वराज्य) - Marathi Programming Language\n");
+    println!("Swaraj - Marathi Programming Language\n");
     println!("USAGE:");
     println!("    {} [OPTIONS] [FILE]\n", program_name);
     println!("OPTIONS:");

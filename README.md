@@ -1,20 +1,22 @@
-# Swaraj (स्वराज्य)
+# Swaraj
 
 **A Marathi Programming Language**
+
+![Swaraj Demo](assets/demo.gif)
 
 Swaraj is a programming language with 100% Marathi keywords, designed to honor Maharashtra's linguistic heritage while providing modern programming capabilities.
 
 ## Philosophy
 
-**Swaraj** (स्वराज्य) means "self-rule" or "independence" in Marathi. This language embodies that spirit by using authentic Marathi words for all keywords, making programming accessible and natural for Marathi speakers.
+**Swaraj** means "self-rule" or "independence" in Marathi. This language embodies that spirit by using authentic Marathi words for all keywords, making programming accessible and natural for Marathi speakers.
 
 ## Features
 
-- 🇮🇳 **100% Marathi Keywords** - Every keyword is authentic Marathi
-- ⚡ **Fast & Safe** - Written in Rust for performance and safety
-- 🎯 **Simple & Clean** - Easy to learn, powerful to use
-- 📝 **Intuitive Syntax** - Based on natural Marathi grammar
-- 🔧 **Modern Features** - Functions, recursion, loops, conditionals, lists
+- **100% Marathi Keywords** - Every keyword is authentic Marathi
+- **Fast & Safe** - Written in Rust for performance and safety
+- **Simple & Clean** - Easy to learn, powerful to use
+- **Intuitive Syntax** - Based on natural Marathi grammar
+- **Modern Features** - Functions, recursion, loops, conditionals, lists
 
 ## Installation
 
@@ -169,6 +171,6 @@ MIT License
 
 ---
 
-**Swaraj - Programming with स्वतंत्रता (Independence)** 🇮🇳
+**Swaraj - Programming with Independence**
 
-Made with ❤️ for Maharashtra
+Made with love for Maharashtra
