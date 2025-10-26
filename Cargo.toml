@@ -1,0 +1,18 @@
+[package]
+name = "swaraj"
+version = "0.2.0"
+edition = "2021"
+authors = ["Swaraj Contributors"]
+description = "A Marathi-inspired programming language with 100% Marathi keywords"
+license = "MIT"
+repository = "https://github.com/yourusername/swaraj"
+keywords = ["marathi", "programming-language", "interpreter", "india"]
+categories = ["development-tools"]
+
+[[bin]]
+name = "swaraj"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
