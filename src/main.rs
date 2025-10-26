@@ -92,8 +92,8 @@ fn run_repl() {
 
         // Exit commands
         if input == "baher" || input == "exit" || input == "quit" {
-            println!("\n  धन्यवाद! (Dhanyavaad - Thank you!)");
-            println!("  Namaste! 🙏\n");
+            println!("\n  Thank you!");
+            println!("  Namaste!\n");
             break;
         }
 
@@ -123,7 +123,7 @@ fn run_repl() {
 
         match run(input.to_string()) {
             Ok(_) => {}
-            Err(err) => eprintln!("  ❌ {}", err),
+            Err(err) => eprintln!("  Error: {}", err),
         }
 
         line_number += 1;
